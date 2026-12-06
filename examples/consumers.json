@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Receipt renderer",
+    "operation": "GET /receipts/{id}",
+    "status": "200",
+    "pointer": "/content/application~1json/schema/properties/totalCents"
+  }
+]
