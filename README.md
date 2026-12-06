@@ -92,11 +92,3 @@ to repository contents. The separate tests job runs the proposed code. To
 make the verdict block a merge, make **Response contract** required in your
 branch protection or ruleset. Put workflow and checker changes under the
 same review rules you use for other CI policy.
-
-For a rename, first ship the new field alongside the old one. Move consumers
-to the new field, then review the retirement as an explicit contract change
-with current dependency evidence. The check deliberately has no automatic
-approval or override based on a version bump or missing manifest entry.
-
-See [recorded demo results](docs/demo-evidence.md) for what was exercised
-locally and what remains to verify on GitHub.
