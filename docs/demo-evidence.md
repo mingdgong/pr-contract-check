@@ -34,6 +34,10 @@ node src/cli.mjs "$base" "$next" --consumers examples/consumers.json
 rm "$base" "$next"
 ```
 
-These are local results. Once the repository and demo branches are published,
-open two pull requests against `main` to verify GitHub renders the verdicts
-and record links to the checks.
+## GitHub pull requests
+
+Both proposals are open against `main`. The **Checks** tab shows the
+**Response contract** job and its review summary.
+
+- [Breaking rename](https://github.com/mingdgong/pr-contract-check/pull/1)
+- [Additive field](https://github.com/mingdgong/pr-contract-check/pull/2)
