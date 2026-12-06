@@ -29,7 +29,7 @@ try {
   for (const plan of plans) {
     const summary = join(evidence, plan.name + ".md");
     const run = spawnSync(process.execPath, [
-      "src/cli.mjs", "openapi.json", `examples/contracts/${plan.name}.json`,
+      "src/cli.mjs", "examples/contracts/baseline.json", `examples/contracts/${plan.name}.json`,
       "--consumers", "examples/consumers.json", "--format", "github",
     ], { encoding: "utf8", env: { ...process.env, GITHUB_STEP_SUMMARY: summary } });
     assert.equal(run.status, plan.exit, run.stderr);

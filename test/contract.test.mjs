@@ -9,7 +9,7 @@ import { compare, readConsumers } from "../src/compare.mjs";
 import { renderReceipt } from "../examples/client.mjs";
 
 const load = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
-const baseline = load("../openapi.json");
+const baseline = load("../examples/contracts/baseline.json");
 const consumers = load("../examples/consumers.json");
 const operation = "GET /receipts/{id}";
 const get = doc => doc.paths["/receipts/{id}"].get;
@@ -121,7 +121,7 @@ test("rejects a manifest that points to a field absent from the baseline", () =>
 });
 
 test("CLI returns stable JSON and distinct policy and tool exit codes", () => {
-  const args = ["src/cli.mjs", "openapi.json"];
+  const args = ["src/cli.mjs", "examples/contracts/baseline.json"];
   const cli = (...rest) => spawnSync(process.execPath, [...args, ...rest], { encoding: "utf8" });
   const breaking = cli("examples/contracts/breaking.json", "--format", "json", "--consumers", "examples/consumers.json");
   assert.equal(breaking.status, 1);
