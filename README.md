@@ -15,6 +15,9 @@ The check compares two OpenAPI documents and reports changes that can break
 clients consuming JSON success responses. The same command runs locally and
 in GitHub Actions. The fixtures let you test both sides of the decision.
 
+[Breaking example](https://github.com/mingdgong/pr-contract-check/pull/1) ·
+[Additive example](https://github.com/mingdgong/pr-contract-check/pull/2)
+
 ## Run the two proposals
 
 Requires Node.js 24 and npm. The checker has no package dependencies.
