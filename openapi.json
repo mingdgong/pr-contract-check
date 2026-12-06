@@ -38,13 +38,13 @@
         "type": "object",
         "required": [
           "id",
-          "totalCents"
+          "amountCents"
         ],
         "properties": {
           "id": {
             "type": "string"
           },
-          "totalCents": {
+          "amountCents": {
             "type": "integer"
           }
         }
